@@ -1,0 +1,13 @@
+# Umgebungsvariablen & Geheimnisse – NIEMALS hochladen
+.env
+.env.*
+*.pem
+*.key
+secrets.json
+
+# macOS Systemdateien
+.DS_Store
+
+# Editor-Konfiguration
+.vscode/
+.idea/
