@@ -1043,7 +1043,7 @@ function init() {
   resize();
   window.addEventListener('resize', resize);
 
-  game.highScore = parseInt(localStorage.getItem('asteroidsHigh') || '0', 10);
+  game.highScore = parseInt(localStorage.getItem('asteroidsHigh') || '0', 10) || 0;
 
   requestAnimationFrame(ts => {
     game.lastTime = ts;
